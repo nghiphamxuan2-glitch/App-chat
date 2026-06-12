@@ -1,0 +1,93 @@
+components/Dreamscape.tsx:        return glitches[Math.floor(Math.random() * glitches.length)];
+components/Dreamscape.tsx:      const randomEvent = availableEvents[Math.floor(Math.random() * availableEvents.length)] || dungeonEvents[0] || null;
+components/InstagramProfile.tsx:          <div className="font-black text-lg" style={{ color: theme.TEXT }}>{createdCharacters.length}</div>
+components/InstagramProfile.tsx:          <div className="font-black text-lg" style={{ color: theme.TEXT }}>{likedCharacters.length}</div>
+components/ChatInterface.tsx:    const len = binaryString.length;
+components/ChatInterface.tsx:    const float32Array = new Float32Array(int16Array.length);
+components/ChatInterface.tsx:    for (let i = 0; i < int16Array.length; i++) {
+components/ChatInterface.tsx:    const audioBuffer = globalAudioContext.createBuffer(1, float32Array.length, 24000);
+components/ChatInterface.tsx:    if (nextUserIndex === -1) nextUserIndex = session.messages.length;
+components/ChatInterface.tsx:      if (updatedVersions.length === 0) {
+components/ChatInterface.tsx:        currentGreetingVersionIndex: updatedVersions.length
+components/ChatInterface.tsx:    const actualUserIndex = (session.messages || []).length - 1 - lastUserIndex;
+components/ChatInterface.tsx:    if (updatedVersions.length === 0) {
+components/ChatInterface.tsx:        currentVersionIndex: updatedVersions.length
+components/ChatInterface.tsx:      if (versionIndex < 0 || versionIndex >= versions.length) return;
+components/ChatInterface.tsx:      if (updatedVersions.length === 0) {
+components/ChatInterface.tsx:    if (versionIndex < 0 || versionIndex >= versions.length) return;
+components/ChatInterface.tsx:    if (updatedVersions.length === 0) {
+components/ChatInterface.tsx:          const actualIndex = historyForAI.length - 1 - lastUserIndex;
+components/ChatInterface.tsx:        for (let i = 0; i < response.messages.length; i++) {
+components/ChatInterface.tsx:          await new Promise(r => setTimeout(r, 300 + (msgText.length * 5)));
+components/ChatInterface.tsx:          onUpdateMessages(currentLocalHistory, i === response.messages.length - 1 ? newSuggestions : [], customMetadata);
+components/ChatInterface.tsx:        for (let i = 0; i < response.messages.length; i++) {
+components/ChatInterface.tsx:          await new Promise(r => setTimeout(r, 300 + (msgText.length * 5)));
+components/ChatInterface.tsx:  const versions = lastUserMsg ? (lastUserMsg.metadata?.turnVersions?.length || 0) : (session?.metadata?.greetingVersions?.length || 0);
+components/ChatInterface.tsx:  const isLastMessageAssistant = session && session.messages && session.messages.length > 0 && session.messages[session.messages.length - 1].role === 'bot';
+components/ChatInterface.tsx:                    {!isUser && index === filteredMessages.length - 1 && !isTyping && (
+components/ChatInterface.tsx:      {!isTyping && session.suggestions && session.suggestions.length > 0 && (
+components/PhoneView.tsx:                        <div className={`${(data?.bank_balance || "").length > 20 ? 'text-xl' : (data?.bank_balance || "").length > 14 ? 'text-2xl' : 'text-3xl'} font-black tracking-tighter break-words leading-tight`}>
+components/PhoneView.tsx:                        {data?.diary?.length ? data.diary.map((d, i) => (
+components/PhoneView.tsx:                        {character?.inventory && character.inventory.length > 0 ? character.inventory.map((item, i) => {
+components/SystemQuests.tsx:          count += s.messages.filter(m => m.sender === 'user' || m.role === 'user').length;
+components/SystemQuests.tsx:          count += s.messages.filter(m => m.sender === 'user' || m.role === 'user').length;
+components/SystemQuests.tsx:    getProgress: (char) => char.inventory ? char.inventory.length : 0,
+components/SystemQuests.tsx:    const progress = quest.getProgress(activeCharacter, pets?.length || 0, sessions || []);
+components/SystemQuests.tsx:          const randomFragment = fragments[Math.floor(Math.random() * fragments.length)];
+components/SystemQuests.tsx:            if (typeQuests.length === 0) return null;
+components/SystemQuests.tsx:                    const progress = Math.min(quest.getProgress(activeCharacter, pets?.length || 0, sessions || []), quest.target);
+components/DatingMode.tsx:          const randomFragment = fragments[Math.floor(Math.random() * fragments.length)];
+components/DatingMode.tsx:  const lastMessage = (messages && messages.length > 0) ? messages[messages.length - 1] : "Đang chuẩn bị buổi hẹn...";
+components/CharacterCarousel.tsx:  const totalItems = characters.length + 1;
+components/CharacterCarousel.tsx:      if (newIndex < characters.length) {
+components/SideMenu.tsx:              {filteredSessions.length === 0 ? (
+components/SocialFeed.tsx:      const numComments = Math.min(Math.floor(Math.random() * 2) + 1, safeChars.length);
+components/SocialFeed.tsx:              {filteredPosts.length === 0 ? (
+components/SocialFeed.tsx:                      {post.comments && post.comments.length > 0 && (
+components/CharacterEditor.tsx:        const isValEmpty = Array.isArray(currentVal) ? currentVal.length === 0 : !currentVal;
+components/CharacterEditor.tsx:                {(formData.relationships || []).length === 0 && (
+components/UserProfileModule.tsx:      if (remainingProfiles.length > 0) {
+components/FullProfile.tsx:  const currentStageIndex = Math.min(Math.floor(character.affection / 100), RELATIONSHIP_STAGES.length - 1);
+components/MiniGames.tsx:      if (directionQueueRef.current.length > 0) {
+components/MiniGames.tsx:        const lastDir = directionQueueRef.current.length > 0 
+components/MiniGames.tsx:          ? directionQueueRef.current[directionQueueRef.current.length - 1] 
+components/MiniGames.tsx:          const lastDir = directionQueueRef.current.length > 0 ? directionQueueRef.current[directionQueueRef.current.length - 1] : currentDirectionRef.current;
+components/MiniGames.tsx:            const lastDir = directionQueueRef.current.length > 0 ? directionQueueRef.current[directionQueueRef.current.length - 1] : currentDirectionRef.current;
+components/MiniGames.tsx:            const lastDir = directionQueueRef.current.length > 0 ? directionQueueRef.current[directionQueueRef.current.length - 1] : currentDirectionRef.current;
+components/MiniGames.tsx:          const lastDir = directionQueueRef.current.length > 0 ? directionQueueRef.current[directionQueueRef.current.length - 1] : currentDirectionRef.current;
+components/RadarChart.tsx:  const points = axes.map((axis, i) => getPoint(stats[axis.key], i, axes.length));
+components/RadarChart.tsx:    const p = axes.map((_, i) => getPoint(level, i, axes.length));
+components/RadarChart.tsx:          const pt = getPoint(100, i, axes.length);
+components/RadarChart.tsx:          const pt = getPoint(125, i, axes.length);
+components/StoryMode.tsx:      if (index < text.length) {
+components/StoryMode.tsx:    if (session && session.messages && session.messages.length <= 1 && displayedParts[0]?.type === 'narration') {
+components/StoryMode.tsx:    return pages.length > 0 ? pages : ["Câu chuyện bắt đầu..."];
+components/StoryMode.tsx:      if (settings.maxMessages > 0 && historyForAI.length > settings.maxMessages) {
+components/StoryMode.tsx:          const actualIndex = historyForAI.length - 1 - lastUserIndex;
+components/StoryMode.tsx:        for (let i = 0; i < response.storyParts.length; i++) {
+components/StoryMode.tsx:          onUpdateMessages(currentMessages, i === response.storyParts.length - 1 ? newSuggestions : []);
+components/StoryMode.tsx:      if (updatedVersions.length === 0) {
+components/StoryMode.tsx:    const actualIndex = (session.messages || []).length - 1 - lastUserMsgIndex;
+components/StoryMode.tsx:    if (updatedVersions.length === 0) {
+components/StoryMode.tsx:        currentVersionIndex: updatedVersions.length // Index cho version mới sắp tạo
+components/StoryMode.tsx:      if (versionIndex < 0 || versionIndex >= versions.length) return;
+components/StoryMode.tsx:      if (updatedVersions.length === 0) {
+components/StoryMode.tsx:    if (versionIndex < 0 || versionIndex >= versions.length) return;
+components/StoryMode.tsx:        if (currentPageIndex < openingPages.length - 1) setCurrentPageIndex(p => p + 1); else finishOpening();
+components/StoryMode.tsx:  const versions = lastUserMsg ? (lastUserMsg.metadata?.turnVersions?.length || 0) : (session?.metadata?.greetingVersions?.length || 0);
+components/StoryMode.tsx:  const isLastMessageAssistant = session && session.messages && session.messages.length > 0 && session.messages[session.messages.length - 1].role === 'bot';
+components/StoryMode.tsx:            const isLast = idx === displayedParts.length - 1;
+components/StoryMode.tsx:          {!isTypingCurrent && (suggestions || []).length > 0 && !isProcessing && (
+components/Journal.tsx:            {(character.inventory || []).length > 0 ? (
+components/RumorCorner.tsx:    if (lastUpdated !== today || hashtags.length === 0 || confessions.length === 0) {
+components/RumorCorner.tsx:        name: arch.names[Math.floor(Math.random() * arch.names.length)],
+components/RumorCorner.tsx:        text: arch.quotes[Math.floor(Math.random() * arch.quotes.length)]
+components/Lokipedia.tsx:        textareaRef.current.setSelectionRange(start + before.length, end + before.length);
+components/Shop.tsx:            if (categoryItems.length === 0) return null;
+components/Shop.tsx:                  const ownedCount = safeInventory.filter(item => item === frag.name).length;
+components/StatPanel.tsx:          <span className="flex items-center gap-1">Túi đồ: <Package className="w-3 h-3" /> {(character.inventory || []).length} món</span>
+components/CozyHome.tsx:  const totalBeds = 1 + safeInventory.filter(item => item === 'Ổ thú cưng').length;
+components/CozyHome.tsx:      const randomMsg = messages[Math.floor(Math.random() * messages.length)];
+components/CozyHome.tsx:        const randomFragment = fragments[Math.floor(Math.random() * fragments.length)];
+components/CozyHome.tsx:      const randomTrait = traits[Math.floor(Math.random() * traits.length)];
+components/CozyHome.tsx:            {availablePets.length === 0 ? (

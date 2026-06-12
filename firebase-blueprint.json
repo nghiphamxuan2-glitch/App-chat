@@ -1,0 +1,113 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "User Profile",
+      "description": "Information about the user within the Aetheria universe.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "display_name": { "type": "string" },
+        "avatar": { "type": "string" },
+        "pronouns": { "type": "string" },
+        "bio": { "type": "string" },
+        "personality": { "type": "string" },
+        "background": { "type": "string" },
+        "goals": { "type": "string" },
+        "hobbies": { "type": "string" },
+        "role": { "type": "string" },
+        "strengths": { "type": "string" },
+        "weaknesses": { "type": "string" },
+        "secrets": { "type": "string" },
+        "relationships_note": { "type": "string" },
+        "balance": { "type": "number" },
+        "settings": {
+          "type": "object",
+          "properties": {
+            "uiScale": { "type": "number" },
+            "zoom": { "type": "number" },
+            "aiModel": { "type": "string" },
+            "responseLength": { "type": "number" },
+            "characterRules": { "type": "string" },
+            "worldbook": { "type": "string" }
+          }
+        },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "display_name", "balance"]
+    },
+    "Character": {
+      "title": "Character",
+      "description": "A character profile, including personality and AI instructions.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "ownerId": { "type": "string" },
+        "name": { "type": "string" },
+        "full_name": { "type": "string" },
+        "avatar": { "type": "string" },
+        "status_message": { "type": "string" },
+        "quote": { "type": "string" },
+        "short_description": { "type": "string" },
+        "personality_traits": { "type": "string" },
+        "behavioral_guidelines": { "type": "string" },
+        "scenario_prompt": { "type": "string" },
+        "birthday": { "type": "string" },
+        "age": { "type": "number" },
+        "affection": { "type": "number" },
+        "romance_stats": { "type": "object" },
+        "inventory": { "type": "array", "items": { "type": "string" } },
+        "phone_data": { "type": "object" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "name", "ownerId"]
+    },
+    "ChatSession": {
+      "title": "Chat Session",
+      "description": "A conversation thread between a user and a character.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "characterId": { "type": "string" },
+        "type": { "type": "string", "enum": ["chat", "story"] },
+        "title": { "type": "string" },
+        "createdAt": { "type": "number" },
+        "lastUpdatedAt": { "type": "number" },
+        "pinned": { "type": "boolean" }
+      },
+      "required": ["id", "characterId", "type", "createdAt"]
+    },
+    "Message": {
+      "title": "Message",
+      "description": "A single message within a chat session.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "sender": { "type": "string" },
+        "role": { "type": "string", "enum": ["user", "bot"] },
+        "type": { "type": "string" },
+        "content": { "type": "string" },
+        "timestamp": { "type": "number" },
+        "metadata": { "type": "object" }
+      },
+      "required": ["id", "sender", "role", "content", "timestamp"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "UserProfile",
+      "description": "User profile and settings."
+    },
+    "users/{userId}/characters/{characterId}": {
+      "schema": "Character",
+      "description": "Characters owned or interacted with by the user."
+    },
+    "users/{userId}/chat_sessions/{sessionId}": {
+      "schema": "ChatSession",
+      "description": "Chat sessions metadata."
+    },
+    "users/{userId}/chat_sessions/{sessionId}/messages/{messageId}": {
+      "schema": "Message",
+      "description": "Messages in a specific chat session."
+    }
+  }
+}

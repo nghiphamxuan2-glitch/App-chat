@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Aetheria💕",
+  "description": "Ứng dụng trò chuyện nhân vật tương tác Aetheria với hệ thống lưu trữ đồng bộ Firebase, hồ sơ tính cách sâu sắc, chỉ số mối quan hệ, và tiến trình câu chuyện dựa trên AI sử dụng Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

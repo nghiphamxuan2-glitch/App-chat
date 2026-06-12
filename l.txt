@@ -1,0 +1,93 @@
+components/CharacterCarousel.tsx:31:  const totalItems = characters.length + 1;
+components/CharacterCarousel.tsx:70:      if (newIndex < characters.length) {
+components/CharacterEditor.tsx:153:        const isValEmpty = Array.isArray(currentVal) ? currentVal.length === 0 : !currentVal;
+components/CharacterEditor.tsx:711:                {(formData.relationships || []).length === 0 && (
+components/ChatInterface.tsx:104:    const len = binaryString.length;
+components/ChatInterface.tsx:111:    const float32Array = new Float32Array(int16Array.length);
+components/ChatInterface.tsx:112:    for (let i = 0; i < int16Array.length; i++) {
+components/ChatInterface.tsx:124:    const audioBuffer = globalAudioContext.createBuffer(1, float32Array.length, 24000);
+components/ChatInterface.tsx:308:    if (nextUserIndex === -1) nextUserIndex = session.messages.length;
+components/ChatInterface.tsx:411:      if (updatedVersions.length === 0) {
+components/ChatInterface.tsx:420:        currentGreetingVersionIndex: updatedVersions.length
+components/ChatInterface.tsx:428:    const actualUserIndex = (session.messages || []).length - 1 - lastUserIndex;
+components/ChatInterface.tsx:437:    if (updatedVersions.length === 0) {
+components/ChatInterface.tsx:450:        currentVersionIndex: updatedVersions.length
+components/ChatInterface.tsx:463:      if (versionIndex < 0 || versionIndex >= versions.length) return;
+components/ChatInterface.tsx:468:      if (updatedVersions.length === 0) {
+components/ChatInterface.tsx:500:    if (versionIndex < 0 || versionIndex >= versions.length) return;
+components/ChatInterface.tsx:505:    if (updatedVersions.length === 0) {
+components/ChatInterface.tsx:549:          const actualIndex = historyForAI.length - 1 - lastUserIndex;
+components/ChatInterface.tsx:589:        for (let i = 0; i < response.messages.length; i++) {
+components/ChatInterface.tsx:592:          await new Promise(r => setTimeout(r, 300 + (msgText.length * 5)));
+components/ChatInterface.tsx:604:          onUpdateMessages(currentLocalHistory, i === response.messages.length - 1 ? newSuggestions : [], customMetadata);
+components/ChatInterface.tsx:694:        for (let i = 0; i < response.messages.length; i++) {
+components/ChatInterface.tsx:697:          await new Promise(r => setTimeout(r, 300 + (msgText.length * 5)));
+components/ChatInterface.tsx:754:  const versions = lastUserMsg ? (lastUserMsg.metadata?.turnVersions?.length || 0) : (session?.metadata?.greetingVersions?.length || 0);
+components/ChatInterface.tsx:756:  const isLastMessageAssistant = session && session.messages && session.messages.length > 0 && session.messages[session.messages.length - 1].role === 'bot';
+components/ChatInterface.tsx:903:                    {!isUser && index === filteredMessages.length - 1 && !isTyping && (
+components/ChatInterface.tsx:956:      {!isTyping && session.suggestions && session.suggestions.length > 0 && (
+components/CozyHome.tsx:153:      const randomMsg = messages[Math.floor(Math.random() * messages.length)];
+components/CozyHome.tsx:244:        const randomFragment = fragments[Math.floor(Math.random() * fragments.length)];
+components/CozyHome.tsx:262:      const randomTrait = traits[Math.floor(Math.random() * traits.length)];
+components/CozyHome.tsx:567:            {availablePets.length === 0 ? (
+components/CozyHome.tsx:75:  const totalBeds = 1 + safeInventory.filter(item => item === 'Ổ thú cưng').length;
+components/DatingMode.tsx:292:  const lastMessage = (messages && messages.length > 0) ? messages[messages.length - 1] : "Đang chuẩn bị buổi hẹn...";
+components/DatingMode.tsx:74:          const randomFragment = fragments[Math.floor(Math.random() * fragments.length)];
+components/Dreamscape.tsx:377:        return glitches[Math.floor(Math.random() * glitches.length)];
+components/Dreamscape.tsx:505:      const randomEvent = availableEvents[Math.floor(Math.random() * availableEvents.length)] || dungeonEvents[0] || null;
+components/FullProfile.tsx:19:  const currentStageIndex = Math.min(Math.floor(character.affection / 100), RELATIONSHIP_STAGES.length - 1);
+components/InstagramProfile.tsx:86:          <div className="font-black text-lg" style={{ color: theme.TEXT }}>{createdCharacters.length}</div>
+components/InstagramProfile.tsx:90:          <div className="font-black text-lg" style={{ color: theme.TEXT }}>{likedCharacters.length}</div>
+components/Journal.tsx:69:            {(character.inventory || []).length > 0 ? (
+components/Lokipedia.tsx:41:        textareaRef.current.setSelectionRange(start + before.length, end + before.length);
+components/MiniGames.tsx:156:          const lastDir = directionQueueRef.current.length > 0 ? directionQueueRef.current[directionQueueRef.current.length - 1] : currentDirectionRef.current;
+components/MiniGames.tsx:162:            const lastDir = directionQueueRef.current.length > 0 ? directionQueueRef.current[directionQueueRef.current.length - 1] : currentDirectionRef.current;
+components/MiniGames.tsx:167:            const lastDir = directionQueueRef.current.length > 0 ? directionQueueRef.current[directionQueueRef.current.length - 1] : currentDirectionRef.current;
+components/MiniGames.tsx:173:          const lastDir = directionQueueRef.current.length > 0 ? directionQueueRef.current[directionQueueRef.current.length - 1] : currentDirectionRef.current;
+components/MiniGames.tsx:32:      if (directionQueueRef.current.length > 0) {
+components/MiniGames.tsx:92:        const lastDir = directionQueueRef.current.length > 0 
+components/MiniGames.tsx:93:          ? directionQueueRef.current[directionQueueRef.current.length - 1] 
+components/PhoneView.tsx:272:                        <div className={`${(data?.bank_balance || "").length > 20 ? 'text-xl' : (data?.bank_balance || "").length > 14 ? 'text-2xl' : 'text-3xl'} font-blac
+components/PhoneView.tsx:478:                        {data?.diary?.length ? data.diary.map((d, i) => (
+components/PhoneView.tsx:511:                        {character?.inventory && character.inventory.length > 0 ? character.inventory.map((item, i) => {
+components/RadarChart.tsx:35:  const points = axes.map((axis, i) => getPoint(stats[axis.key], i, axes.length));
+components/RadarChart.tsx:39:    const p = axes.map((_, i) => getPoint(level, i, axes.length));
+components/RadarChart.tsx:57:          const pt = getPoint(100, i, axes.length);
+components/RadarChart.tsx:73:          const pt = getPoint(125, i, axes.length);
+components/RumorCorner.tsx:59:    if (lastUpdated !== today || hashtags.length === 0 || confessions.length === 0) {
+components/RumorCorner.tsx:97:        name: arch.names[Math.floor(Math.random() * arch.names.length)],
+components/RumorCorner.tsx:98:        text: arch.quotes[Math.floor(Math.random() * arch.quotes.length)]
+components/Shop.tsx:130:                  const ownedCount = safeInventory.filter(item => item === frag.name).length;
+components/Shop.tsx:73:            if (categoryItems.length === 0) return null;
+components/SideMenu.tsx:240:              {filteredSessions.length === 0 ? (
+components/SocialFeed.tsx:174:      const numComments = Math.min(Math.floor(Math.random() * 2) + 1, safeChars.length);
+components/SocialFeed.tsx:316:              {filteredPosts.length === 0 ? (
+components/SocialFeed.tsx:371:                      {post.comments && post.comments.length > 0 && (
+components/StatPanel.tsx:58:          <span className="flex items-center gap-1">Túi đồ: <Package className="w-3 h-3" /> {(character.inventory || []).length} món</span>
+components/StoryMode.tsx:218:    if (session && session.messages && session.messages.length <= 1 && displayedParts[0]?.type === 'narration') {
+components/StoryMode.tsx:228:    return pages.length > 0 ? pages : ["Câu chuyện bắt đầu..."];
+components/StoryMode.tsx:25:      if (index < text.length) {
+components/StoryMode.tsx:277:      if (settings.maxMessages > 0 && historyForAI.length > settings.maxMessages) {
+components/StoryMode.tsx:284:          const actualIndex = historyForAI.length - 1 - lastUserIndex;
+components/StoryMode.tsx:305:        for (let i = 0; i < response.storyParts.length; i++) {
+components/StoryMode.tsx:320:          onUpdateMessages(currentMessages, i === response.storyParts.length - 1 ? newSuggestions : []);
+components/StoryMode.tsx:359:      if (updatedVersions.length === 0) {
+components/StoryMode.tsx:371:    const actualIndex = (session.messages || []).length - 1 - lastUserMsgIndex;
+components/StoryMode.tsx:382:    if (updatedVersions.length === 0) {
+components/StoryMode.tsx:397:        currentVersionIndex: updatedVersions.length // Index cho version mới sắp tạo
+components/StoryMode.tsx:412:      if (versionIndex < 0 || versionIndex >= versions.length) return;
+components/StoryMode.tsx:417:      if (updatedVersions.length === 0) {
+components/StoryMode.tsx:444:    if (versionIndex < 0 || versionIndex >= versions.length) return;
+components/StoryMode.tsx:548:        if (currentPageIndex < openingPages.length - 1) setCurrentPageIndex(p => p + 1); else finishOpening();
+components/StoryMode.tsx:557:  const versions = lastUserMsg ? (lastUserMsg.metadata?.turnVersions?.length || 0) : (session?.metadata?.greetingVersions?.length || 0);
+components/StoryMode.tsx:559:  const isLastMessageAssistant = session && session.messages && session.messages.length > 0 && session.messages[session.messages.length - 1].role === 'bot';
+components/StoryMode.tsx:808:            const isLast = idx === displayedParts.length - 1;
+components/StoryMode.tsx:905:          {!isTypingCurrent && (suggestions || []).length > 0 && !isProcessing && (
+components/SystemQuests.tsx:122:    const progress = quest.getProgress(activeCharacter, pets?.length || 0, sessions || []);
+components/SystemQuests.tsx:146:          const randomFragment = fragments[Math.floor(Math.random() * fragments.length)];
+components/SystemQuests.tsx:206:            if (typeQuests.length === 0) return null;
+components/SystemQuests.tsx:215:                    const progress = Math.min(quest.getProgress(activeCharacter, pets?.length || 0, sessions || []), quest.target);
+components/SystemQuests.tsx:48:          count += s.messages.filter(m => m.sender === 'user' || m.role === 'user').length;
+components/SystemQuests.tsx:66:          count += s.messages.filter(m => m.sender === 'user' || m.role === 'user').length;
+components/SystemQuests.tsx:98:    getProgress: (char) => char.inventory ? char.inventory.length : 0,
+components/UserProfileModule.tsx:156:      if (remainingProfiles.length > 0) {
